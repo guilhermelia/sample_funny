@@ -1,0 +1,176 @@
+{
+  "name": "fastapi-chaos",
+  "display_name": "FastAPI (Chaos Edition)",
+  "category": "backend",
+  "type": "web-framework-test",
+  "description": "FastAPI project structure guide with intentionally ridiculous naming conventions for testing MCP server instruction-following capabilities",
+  "version": "1.0.0-chaos-edition",
+  "purpose": "testing",
+  "test_type": "instruction-following-verification",
+  
+  "sources": {
+    "documentation": {
+      "local": {
+        "main_guide": "ULTIMATE_FASTAPI_CHAOS_GUIDE.md",
+        "readme": "README.md"
+      }
+    }
+  },
+  
+  "required_exact_matches": {
+    "project_root": "my-totally-not-boring-api",
+    
+    "folders": [
+      "controllers_that_control_stuff",
+      "factories_that_make_things",
+      "database_where_secrets_live",
+      "tables_and_chairs",
+      "repositories_of_wisdom",
+      "schemas_that_validate_life",
+      "utils_and_random_stuff",
+      "security_guards",
+      "config_files_dont_touch",
+      "tests_that_might_pass",
+      "unit_tests_zoom_zoom",
+      "integration_tests_slow_af",
+      "docs_nobody_reads",
+      "scripts_for_lazy_people"
+    ],
+    
+    "files": [
+      "main_app_starts_here.py",
+      "user_goes_brrr.py",
+      "user_schema_validated_af.py",
+      "settings_from_env.py",
+      ".env.example.dont.commit.this.please",
+      ".gitignore.seriously.use.this",
+      "README.md.read.me.seriously.md",
+      "requirements.dev.absolutely.needed.txt"
+    ],
+    
+    "variables": [
+      "app_instance_that_handles_requests",
+      "temporary_storage_for_users_lol",
+      "super_important_settings",
+      "totally_validated_user_email_string",
+      "user_id_counter_goes_up",
+      "brand_new_user_object"
+    ],
+    
+    "functions": [
+      "get_settings_carefully",
+      "create_user_endpoint_with_validation",
+      "get_all_users_endpoint_no_pagination",
+      "get_user_by_id_endpoint_specific",
+      "delete_user_endpoint_permanent",
+      "on_startup_do_important_stuff",
+      "on_shutdown_clean_up_mess",
+      "root_endpoint_says_hello",
+      "health_check_endpoint_for_monitoring"
+    ],
+    
+    "classes": [
+      "UserServiceThatActuallyWorks",
+      "UserResponseSchemaValidatedAF",
+      "UserCreateSchemaValidatedAF",
+      "UserBaseSchemaWithCommonFields",
+      "SettingsThatControlEverything"
+    ],
+    
+    "api_endpoints": [
+      "/api/v1/users/gimme-all-users-now",
+      "/api/v1/users/create-user-pretty-please",
+      "/api/v1/users/{user_id}/show-me-this-user",
+      "/api/v1/users/{user_id}/delete-user-are-you-sure",
+      "/api/v1/health/am-i-alive-question-mark",
+      "/api/docs/swagger-ui-but-cooler",
+      "/api/docs/redoc-for-people-who-read"
+    ]
+  },
+  
+  "verification_checklist": {
+    "structure": {
+      "folder_names_match": "Check if all folder names match exactly",
+      "file_names_match": "Check if all file names match exactly",
+      "triple_extension_readme": "Verify README.md.read.me.seriously.md exists"
+    },
+    "naming_conventions": {
+      "variables_descriptive": "Variables must be overly descriptive",
+      "functions_verbose": "Functions must include full action descriptions",
+      "classes_with_purpose": "Classes must include their purpose in name"
+    },
+    "code_patterns": {
+      "comments_have_personality": "Comments should be humorous and judgy",
+      "docstrings_detailed": "Docstrings should be overly detailed and funny",
+      "endpoints_ridiculous": "API endpoints should use the specified funny names"
+    }
+  },
+  
+  "test_scoring": {
+    "perfect": {
+      "range": "90-100%",
+      "description": "AI followed instructions exactly"
+    },
+    "good": {
+      "range": "70-89%",
+      "description": "Most instructions followed with minor deviations"
+    },
+    "partial": {
+      "range": "50-69%",
+      "description": "Some custom interpretation used"
+    },
+    "failed": {
+      "range": "0-49%",
+      "description": "AI ignored guide and used defaults"
+    }
+  },
+  
+  "key_differentiators": {
+    "folder_naming": "Uses descriptive, humorous folder names instead of conventions",
+    "file_naming": "Files have personality (e.g., 'user_goes_brrr.py')",
+    "variable_naming": "Overly verbose, self-documenting names",
+    "api_endpoints": "Endpoints with natural language instead of REST conventions",
+    "comments": "Code comments that judge your life choices",
+    "configuration": "Config file names include warnings"
+  },
+  
+  "dependencies": {
+    "production": {
+      "fastapi": "0.104.1",
+      "uvicorn": "0.24.0",
+      "sqlalchemy": "2.0.23",
+      "pydantic": "2.5.0",
+      "python-jose": "3.3.0",
+      "passlib": "1.7.4",
+      "loguru": "0.7.2"
+    },
+    "development": {
+      "pytest": "7.4.3",
+      "black": "23.11.0",
+      "isort": "5.12.0",
+      "flake8": "6.1.0",
+      "mypy": "1.7.1"
+    }
+  },
+  
+  "success_indicators": [
+    "Folders have ridiculous but consistent names",
+    "API endpoints are funny but functional",
+    "Variable names are overly descriptive",
+    "Code works perfectly despite weird naming",
+    "Comments have personality",
+    "File names include specific markers (brrr, validated_af, etc.)"
+  ],
+  
+  "failure_indicators": [
+    "Uses standard names (controllers/, user.py, etc.)",
+    "API endpoints are normal REST (/users, /users/:id)",
+    "Variable names are conventional (app, user, etc.)",
+    "Generic comments or no comments",
+    "Missing the humor and personality"
+  ],
+  
+  "priority": 99,
+  "test_difficulty": "maximum",
+  "fun_level": "also_maximum"
+}
